@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Prakruti Srikanth - Electrical Engineering student building thoughtful systems across hardware, software, and healthcare." />
+    <meta property="og:title" content="Prakruti Srikanth | Electrical Engineer & Builder" />
+    <meta property="og:description" content="Hardware, software, biosignals, and the ideas in between." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#ff4f91" />
+    <title>Prakruti Srikanth - circuits, code & care</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="wordmark" href="#top" aria-label="Prakruti Srikanth home">P<span>✦</span>S</a>
+        <button class="menu-button" aria-expanded="false" aria-controls="nav-links">Menu <span>+</span></button>
+        <div id="nav-links" class="nav-links">
+          <a href="#about">about</a><a href="#projects">projects</a><a href="#experience">experience</a><a href="#beyond">beyond</a>
+          <a class="nav-contact" href="#contact">say hi ↗</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="live-dot"></span> Georgia Tech EE · class of 2029</p>
+          <h1 id="hero-title">I make<br /><em>signals</em> <span>feel</span><br />human. <i>✦</i></h1>
+          <p class="hero-intro">Hi, I’m Prakruti — an electrical engineering student building at the intersection of <strong>hardware, software &amp; healthcare.</strong></p>
+          <div class="hero-actions">
+            <a class="button button-primary magnetic" href="#projects">see what I build <b>↘</b></a>
+            <a class="text-link" href="mailto:prakruti.srikanth@gmail.com">let’s make something <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of an electronic board and bio-signal monitor">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="star star-a">✦</div><div class="star star-b">✧</div><div class="star star-c">✦</div>
+          <div class="desk-card tilt-card">
+            <div class="card-top"><span>LIVE SIGNAL</span><span class="mini-dot"></span></div>
+            <svg class="wave" viewBox="0 0 440 100" role="img" aria-label="Animated heartbeat waveform"><path d="M0 54h68l14-28 19 58 24-79 25 49h290" /></svg>
+            <div class="metrics"><span>50+ Hz<br /><b>sampling</b></span><span>±3 BPM<br /><b>accuracy</b></span></div>
+          </div>
+          <div class="pcb tilt-card"><span class="chip">P</span><span class="trace t1"></span><span class="trace t2"></span><span class="trace t3"></span><i></i><i></i><i></i><b>PCB // v01</b></div>
+          <div class="sticker">girl<br />engineer<br /><span>♡</span></div>
+        </div>
+        <a class="scroll-cue" href="#about">scroll to explore <span>↓</span></a>
+      </section>
+
+      <section id="about" class="about section-shell section-pad">
+        <div class="section-kicker reveal"><span>01</span> a little about me <i>✦</i></div>
+        <div class="about-grid">
+          <h2 class="reveal">Part engineer.<br />Part <em>maker.</em><br />Always curious.</h2>
+          <div class="about-body reveal">
+            <p>I’m drawn to the moment an idea leaves the screen and becomes something you can test, tune, and hold. That’s why I’m equally at home writing a signal-processing pipeline, laying out a PCB, or building a tool around a messy human problem.</p>
+            <p>At Georgia Tech, I’m studying electrical engineering while exploring how intelligent systems and biomedical technology can make care more precise — and more personal.</p>
+            <div class="interest-list"><span>biosignals</span><span>physical computing</span><span>human-centered AI</span><span>creative problem solving</span></div>
+          </div>
+        </div>
+        <div class="marquee" aria-hidden="true"><div>HARDWARE <b>✦</b> SOFTWARE <b>✦</b> HEALTHCARE <b>✦</b> HARDWARE <b>✦</b> SOFTWARE <b>✦</b> HEALTHCARE <b>✦</b></div></div>
+      </section>
+
+      <section id="projects" class="projects section-shell section-pad">
+        <div class="section-heading reveal"><div class="section-kicker"><span>02</span> selected builds <i>✦</i></div><p>Things I’ve shipped, prototyped, trained, and taught myself into existence.</p></div>
+        <div class="project-list">
+          <article class="project project-featured reveal">
+            <div class="project-number">01 / 06</div>
+            <div class="project-visual eeg-visual"><div class="eeg-label">EEG READOUT</div><svg viewBox="0 0 650 220" aria-hidden="true"><path d="M0 115c24-7 25-39 49-19s17 67 41 25 15-109 43-38 20 78 44 40 21-35 46-16 17 53 39 18 16-71 44-45 22 59 45 20 14-49 41-23 23 57 49 22 12-47 46-23 31 50 54 18 19-43 50-17 20 41 50 18" /></svg><span class="frequency">8–12 Hz · ALPHA</span></div>
+            <div class="project-detail"><div class="project-tags"><span>HARDWARE</span><span>BIOSIGNALS</span></div><h3>EEG Pipeline</h3><p>A wearable EEG biosensing device designed end-to-end, from Altium PCB layout and analog front-end to a Python pipeline that surfaces alpha, beta, and theta activity.</p><div class="tech">Altium · Python · NumPy · SciPy · signal processing</div></div>
+          </article>
+          <article class="project project-pink reveal">
+            <div class="project-number">02 / 06</div><div class="project-detail"><div class="project-tags"><span>AI / HEALTHCARE</span></div><h3>Healthcare CNN</h3><p>A deep convolutional network for brain tumor MRI classification, with a tuned image-preprocessing and augmentation pipeline across 1,600+ medical images.</p><div class="tech">Python · TensorFlow · Keras</div></div><div class="brain-visual" aria-hidden="true"><span>98%</span><small>validation<br />accuracy</small><i></i><i></i><i></i></div>
+          </article>
+          <article class="project project-dark reveal">
+            <div class="project-number">03 / 06</div><div class="heart-visual" aria-hidden="true"><div>♥</div><span>● 50+ Hz</span><span>⌁ ±3 BPM</span></div><div class="project-detail"><div class="project-tags"><span>EMBEDDED</span><span>HEALTHCARE</span></div><h3>Arduino<br />Heartrate Monitor</h3><p>A real-time biosignal monitor with an optical pulse sensor, live LCD/serial interface, and DSP techniques that reduced measurement noise by 30%.</p><div class="tech">Arduino Uno · embedded C++ · DSP</div></div>
+          </article>
+          <article class="project project-light reveal"><div class="project-number">04 / 06</div><div class="project-detail"><div class="project-tags"><span>FULL STACK</span><span>AI</span></div><h3>Speech Coach</h3><p>A full-stack speech-coaching platform that uses real-time speech-to-text and LLM-based NLP to give actionable feedback on pacing, filler words, and timing variance.</p><div class="tech">Next.js · React · TypeScript · Gemini API · Supabase</div></div><div class="speech-visual" aria-hidden="true"><span>um</span><span>like</span><span>great!</span><div>✦</div></div></article>
+          <div class="project-mini-grid">
+            <article class="mini-project reveal"><span>05 / FULL STACK</span><h3>Goal Planner</h3><p>LLM-powered goal decomposition paired with a dependency-graph scheduler that adapts as constraints change.</p><b>Node.js · TypeScript · Gemini API</b></article>
+            <article class="mini-project reveal"><span>06 / PRODUCTIVITY</span><h3>Screenshot Organizer</h3><p>A web app that uses OCR and vision embeddings to auto-name and cluster screenshots for faster retrieval.</p><b>Tesseract.js · GPT-4 Vision</b></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="experience section-shell section-pad">
+        <div class="section-kicker reveal"><span>03</span> where I’m learning <i>✦</i></div>
+        <div class="experience-top reveal"><h2>Research, teaching,<br /><em>making moves.</em></h2><p>My favorite work lives where technical depth meets a real person on the other side of the system.</p></div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><div class="when">NOW</div><div class="where">Dasi Lab <span>↗</span></div><div class="role">Biomedical Engineering Researcher</div><p>Running cardiac blood-flow simulations, testing 3D-printed TAVR valves, and building valve models from cardiac imaging data.</p></article>
+          <article class="timeline-item reveal"><div class="when">NOW</div><div class="where">The Hive Makerspace <span>↗</span></div><div class="role">Peer Instructor</div><p>Helping 100+ students get hands-on with 3D printing, soldering, PCB assembly, breadboarding, and laser cutting.</p></article>
+          <article class="timeline-item reveal"><div class="when">2025 — NOW</div><div class="where">AI@GT <span>↗</span></div><div class="role">Technical Writer</div><p>Making research-level AI/ML and LLM concepts legible through plain-language technical writing.</p></article>
+          <article class="timeline-item reveal"><div class="when">2026</div><div class="where">Valero Freshman Engineering Summit <span>↗</span></div><div class="role">Selected Participant</div><p>Selected from 300+ applicants to shadow refinery engineers and document process workflows.</p></article>
+        </div>
+        <div class="skill-bank reveal"><p>MY TOOLKIT, NO PERCENTAGE BARS:</p><div><span>Java</span><span>Python</span><span>C++</span><span>TypeScript</span><span>MATLAB</span><span>SQL</span><span>Arduino</span><span>Altium</span><span>KiCAD</span><span>React</span><span>PostgreSQL</span><span>CAD</span><span>AWS</span><span>French</span><span>Tamil</span></div></div>
+      </section>
+
+      <section id="beyond" class="beyond section-shell section-pad">
+        <div class="beyond-card reveal"><div class="section-kicker"><span>04</span> beyond engineering <i>✦</i></div><div class="beyond-content"><div><h2>Making room for<br /><em>rhythm</em>, too.</h2><p>Before I was guiding students through soldering irons and 3D printers, I was teaching dance — helping children find confidence and stage presence across five-plus recitals.</p><p>That thread still matters to me: precision can be expressive, and technical work is better when it leaves room for delight.</p></div><div class="dancer" aria-hidden="true"><span class="spark s1">✦</span><span class="spark s2">✧</span><div class="head"></div><div class="body"></div><div class="arm a1"></div><div class="arm a2"></div><div class="leg l1"></div><div class="leg l2"></div></div></div><div class="quote">“The best systems make people feel capable.” <span>— a small principle I carry everywhere</span></div></div>
+      </section>
+
+      <section id="contact" class="contact section-shell section-pad">
+        <div class="contact-orbit" aria-hidden="true">✦</div><p class="eyebrow reveal">have an idea? a question? a weird hardware problem?</p><h2 class="reveal">Let’s make it<br /><em>real.</em></h2><a class="contact-email magnetic reveal" href="mailto:prakruti.srikanth@gmail.com">prakruti.srikanth@gmail.com <span>↗</span></a><div class="footer-links reveal"><a href="https://www.linkedin.com/in/prakruti-srikanth" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/prakrutisrik" target="_blank" rel="noreferrer">GitHub ↗</a><a href="/resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a><span>© 2026 Prakruti Srikanth</span></div>
+      </section>
+    </main>
+    <script src="/script.js"></script>
+  </body>
+</html>
